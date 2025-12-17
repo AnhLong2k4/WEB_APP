@@ -4,41 +4,41 @@ Hệ thống quản lý nhân viên hoàn chỉnh với FastAPI (Python) backend
 
 ## Tính năng chính
 
-### 🔐 Xác thực & Phân quyền
+###  Xác thực & Phân quyền
 - Đăng nhập với JWT authentication
 - Phân quyền Admin / User
 - Tài khoản mặc định:
   - Email: `admin@hrm.com`
   - Mật khẩu: `admin123`
 
-### 👥 Quản lý Nhân viên
-- ✅ Thêm, sửa, xóa nhân viên
-- ✅ Xem thông tin chi tiết
-- ✅ Tìm kiếm và lọc (theo tên, email, phòng ban, trạng thái)
-- ✅ Sắp xếp danh sách
-- ✅ Phân trang
-- ✅ Upload avatar nhân viên
-- ✅ Xuất dữ liệu CSV
+###  Quản lý Nhân viên
+-  Thêm, sửa, xóa nhân viên
+-  Xem thông tin chi tiết
+-  Tìm kiếm và lọc (theo tên, email, phòng ban, trạng thái)
+-  Sắp xếp danh sách
+-  Phân trang
+-  Upload avatar nhân viên
+-  Xuất dữ liệu CSV
 
-### 🏢 Quản lý Phòng ban
-- ✅ CRUD phòng ban
-- ✅ Gán nhân viên vào phòng ban
+###  Quản lý Phòng ban
+-  CRUD phòng ban
+-  Gán nhân viên vào phòng ban
 
-### ⏰ Chấm công
-- ✅ Check-in / Check-out đơn giản
-- ✅ Tính toán giờ làm việc tự động
-- ✅ Lịch sử chấm công
-- ✅ Xuất báo cáo CSV
+###  Chấm công
+-  Check-in / Check-out đơn giản
+-  Tính toán giờ làm việc tự động
+-  Lịch sử chấm công
+-  Xuất báo cáo CSV
 
-### 📊 Dashboard
-- ✅ Thống kê tổng quan (tổng nhân viên, phòng ban, chấm công hôm nay)
-- ✅ Biểu đồ phân bố nhân viên theo phòng ban
-- ✅ Biểu đồ trạng thái nhân viên
-- ✅ Danh sách nhân viên mới nhất
+###  Dashboard
+-  Thống kê tổng quan (tổng nhân viên, phòng ban, chấm công hôm nay)
+-  Biểu đồ phân bố nhân viên theo phòng ban
+-  Biểu đồ trạng thái nhân viên
+-  Danh sách nhân viên mới nhất
 
-### 📝 Nhật ký hoạt động
-- ✅ Ghi lại tất cả hoạt động của người dùng
-- ✅ Chi tiết hành động và thời gian
+###  Nhật ký hoạt động
+-  Ghi lại tất cả hoạt động của người dùng
+-  Chi tiết hành động và thời gian
 
 ## Tech Stack
 
